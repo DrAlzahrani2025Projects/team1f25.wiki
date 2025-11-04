@@ -12,5 +12,5 @@ Welcome to the team1f25 wiki!
 # Security vulnerability scan report
 - [ZAP](ZAP)
 - [Docker scan](Docker-scan)
-- [Bill of Materials (BOM)](BOM)
+- [Bill of Materials (BOM)](SBOM-Vulnerability-Report)
 
