@@ -3,7 +3,8 @@ This is a basic mockup of the app's appearance.
 
 
 
-<img width="675" height="573" alt="Ad" src="https://github.com/user-attachments/assets/f140390f-1061-4e78-9733-3fc107bfbddb" />
+
+<img width="976" height="760" alt="ii" src="https://github.com/user-attachments/assets/28490219-1217-412a-a12a-eefd7c98c5e0" />
 
 
 
