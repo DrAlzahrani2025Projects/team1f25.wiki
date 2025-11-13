@@ -1,12 +1,3 @@
-# Low-Fidelity Diagram
-This is a basic mockup of the app's appearance.
-
-
-
-
-<img width="976" height="760" alt="ii" src="https://github.com/user-attachments/assets/28490219-1217-412a-a12a-eefd7c98c5e0" />
-
-
 
 
 
