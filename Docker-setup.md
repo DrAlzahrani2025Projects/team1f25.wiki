@@ -1,6 +1,5 @@
-# Docker Setup Guide  
-*Course:* Software Engineering Concepts (CSE 6550)  
-*Team 1F25 – Scholar Assistant Using AI Agent*
+# Docker Setup Guide   
+*Team 1F25 – Scholar AI Assistant*
 
 ---
 
@@ -19,9 +18,9 @@ Before starting, make sure the following software is installed on your system:
 | Git | A version control system used to clone and manage repositories. | [https://git-scm.com/downloads](https://git-scm.com/downloads) |
 
 Verify Docker installation:
-bash
+```bash
 docker --version
-
+```
 This command should display your Docker version, confirming it’s installed correctly.
 
 ---
@@ -30,19 +29,19 @@ This command should display your Docker version, confirming it’s installed cor
 
 ### Step 1: Clone the Repository
 Download the project files from GitHub using:
-bash
+```bash
 git clone https://github.com/DrAlzahrani2025Projects/team1f25.git
-
+```
 *Definition:*  
 Cloning a repository means creating a local copy of the project on your computer.
 
 ---
 
-### Step 2: Navigate to the Docker Folder
-Move into the project’s Docker setup directory:
-bash
-cd team1f25/docker
-
+### Step 2: Navigate to the team1f25 project
+Move into the project:
+```bash
+cd team1f25
+```
 *Definition:*  
 cd (change directory) is a command used to move between folders in your terminal.
 
@@ -50,9 +49,9 @@ cd (change directory) is a command used to move between folders in your terminal
 
 ### Step 3: Build the Docker Image
 Create a Docker image (a blueprint of your app) from the Dockerfile:
-bash
-docker build -t team1f25-streamlit .
-
+```bash
+docker build -f docker/Dockerfile -t team1f25-streamlit .
+```
 *Definition:*  
 A *Docker image* is a packaged version of your application, including all dependencies, that can be used to create containers.
 
@@ -60,9 +59,9 @@ A *Docker image* is a packaged version of your application, including all depend
 
 ### Step 4: Run the Container
 Start your app inside a container using:
-bash
+```bash
 docker run -p 5001:5001 -e GROQ_API_KEY="your-key" --name team1f25 team1f25-streamlit
-
+```
 *Definition:*  
 A *container* is a running instance of an image.  
 Explanation of command flags:
@@ -74,9 +73,9 @@ Explanation of command flags:
 
 ### Step 5: Open the App
 Once the container is running, open your browser and visit:
-
+```bash
 http://localhost:5001/team1f25
-
+```
 Your Scholar Assistant AI application should now be running.
 
 ---
@@ -87,6 +86,6 @@ Your Scholar Assistant AI application should now be running.
 |------|---------|----------|
 | 1 | Clone the repository | git clone https://github.com/DrAlzahrani2025Projects/team1f25.git |
 | 2 | Navigate to folder | cd team1f25/docker |
-| 3 | Build Docker image | docker build -t team1f25-streamlit . |
+| 3 | Build Docker image | docker build -f docker/Dockerfile -t team1f25-streamlit . |
 | 4 | Run the container | docker run -p 5001:5001 -e GROQ_API_KEY="your-key" --name team1f25 team1f25-streamlit |
 | 5 | Open in browser | http://localhost:5001/team1f25 |
