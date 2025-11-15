@@ -1,66 +1,92 @@
-# Docker Setup Instructions 
-**Course: Software Engineering Concepts (CSE 6550)**
-**Team 1F25 – Scholar Assistant Using Ai Agent**
- 
+# Docker Setup Guide  
+*Course:* Software Engineering Concepts (CSE 6550)  
+*Team 1F25 – Scholar Assistant Using AI Agent*
+
+---
+
 ## Introduction
-Docker is a platform that allows developers to package applications and their dependencies into portable containers. This ensures that software runs consistently across different environments — whether on a personal computer, a cloud server, or a university lab machine. For this ChatBot project, Docker simplifies setup, reduces compatibility issues, and enables smooth deployment for all team members.
-Prerequisites
-Before you begin, make sure you have the following software installed:
+This guide explains how to set up and run the Scholar Assistant AI project using *Docker*.  
+Docker allows you to run applications inside lightweight, isolated environments called *containers*, ensuring consistency across different machines.
 
+---
 
-•	Docker Desktop – 
-Download from https://www.docker.com/products/docker-desktop/
+## Prerequisites
+Before starting, make sure the following software is installed on your system:
 
+| Software | Description | Download Link |
+|-----------|--------------|----------------|
+| Docker Desktop | A platform for building, running, and managing containers. | [https://www.docker.com/products/docker-desktop](https://www.docker.com/products/docker-desktop) |
+| Git | A version control system used to clone and manage repositories. | [https://git-scm.com/downloads](https://git-scm.com/downloads) |
+
+Verify Docker installation:
+bash
+docker --version
+
+This command should display your Docker version, confirming it’s installed correctly.
+
+---
 
 ## Step-by-Step Setup Guide
 
-**Step 1: Install Docker**
-Visit Docker’s official website and install Docker Desktop for your operating system. Ensure that Docker Engine is running after installation. For Windows, you may need to enable WSL 2 integration.
+### Step 1: Clone the Repository
+Download the project files from GitHub using:
+bash
+git clone https://github.com/DrAlzahrani2025Projects/team1f25.git
 
-**Step 2: Clone the Repository**
-Use Git to clone the project repository to your local system.
-Command:
+*Definition:*  
+Cloning a repository means creating a local copy of the project on your computer.
 
-```bash
- git clone https://github.com/DrAlzahrani2025Projects/team1f25.git
-```
+---
 
-**Step 3: Navigate to the Repository**
-Change to the project directory using the terminal:
+### Step 2: Navigate to the Docker Folder
+Move into the project’s Docker setup directory:
+bash
+cd team1f25/docker
 
-```bash
-cd team1f25
-```
+*Definition:*  
+cd (change directory) is a command used to move between folders in your terminal.
 
+---
 
-**Step 4: Make Scripts Executable**
-Give executable permissions to the setup and cleanup scripts (Linux/Mac users):
+### Step 3: Build the Docker Image
+Create a Docker image (a blueprint of your app) from the Dockerfile:
+bash
+docker build -t team1f25-streamlit .
 
-```bash
-chmod +x scripts/startup.sh scripts/cleanup.sh`
-```
+*Definition:*  
+A *Docker image* is a packaged version of your application, including all dependencies, that can be used to create containers.
 
+---
 
-On Windows, run these commands in a bash terminal such as Git Bash or WSL.
+### Step 4: Run the Container
+Start your app inside a container using:
+bash
+docker run -p 5001:5001 -e GROQ_API_KEY="your-key" --name team1f25 team1f25-streamlit
 
-**Step 5: Run the Startup Script**
-Execute the startup script to build and run the Docker container:
+*Definition:*  
+A *container* is a running instance of an image.  
+Explanation of command flags:
+- -p 5001:5001 — Maps port 5001 on your machine to port 5001 in the container.  
+- -e GROQ_API_KEY="your-key" — Passes your API key as an environment variable.  
+- --name team1f25 — Names your container “team1f25”.
 
-```bash
-./scripts/startup.sh
-```
+---
 
-This will pull necessary images, build the container, and start the ChatBot service.
+### Step 5: Open the App
+Once the container is running, open your browser and visit:
 
-**Step 6: Access the ChatBot**
-Once the container starts, open a web browser and visit:
+http://localhost:5001/team1f25
 
-`http://localhost:5001/team1f25`
+Your Scholar Assistant AI application should now be running.
 
-**Step 7: Stop and Clean Up**
-To stop and remove the container, run the cleanup script:
+---
 
-`./scripts/cleanup.sh`
+## Summary
 
-
-By following this guide, you have successfully containerized and deployed the ChatBot project using Docker. This setup ensures consistency across environments and simplifies both development and collaboration within the team.
+| Step | Action | Command |
+|------|---------|----------|
+| 1 | Clone the repository | git clone https://github.com/DrAlzahrani2025Projects/team1f25.git |
+| 2 | Navigate to folder | cd team1f25/docker |
+| 3 | Build Docker image | docker build -t team1f25-streamlit . |
+| 4 | Run the container | docker run -p 5001:5001 -e GROQ_API_KEY="your-key" --name team1f25 team1f25-streamlit |
+| 5 | Open in browser | http://localhost:5001/team1f25 |
