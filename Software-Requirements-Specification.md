@@ -1,5 +1,3 @@
-# Software Requirements Specification (SRS)
-
 Project: CSUSB Scholarly AI Assistant
 
 Version: 1.0
