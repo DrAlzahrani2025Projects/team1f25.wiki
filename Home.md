@@ -11,5 +11,5 @@ Scholar Assistant is an AI-powered research assistant that helps students and re
 
 
 # Docker setup instructions
-- [Docker setup](Docker-setup)
+- [Docker Setup Guide](Docker-Setup-Guide)
 
