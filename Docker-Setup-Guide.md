@@ -1,4 +1,3 @@
-# Docker Setup Guide   
 *Team 1F25 – Scholar AI Assistant*
 
 ---
