@@ -5,7 +5,7 @@ Scholar Assistant is an AI-powered research assistant that helps students and re
 
 # Project documentation
 - [Software Requirements Specification (SRS)](SRS)
-- [Architecture Diagram](Architecture)
+- [Architecture Diagram](Architecture-Diagram)
 - [Low Fidelity Diagram](Low-Fidelity-Diagram)
 - [User Guide](User-Guide)
 
