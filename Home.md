@@ -1,15 +1,30 @@
-Welcome to the team1f25 wiki!
+# 🧠 Scholar Assistant
 
-Scholar Assistant is an AI-powered research assistant that helps students and researchers easily find and organize scholarly articles from the CSUSB Library and OneSearch systems. It allows users to search academic resources through natural queries and view organized, citation-based results for efficient research.
+> **Scholar Assistant** is an AI-powered research assistant that helps students and researchers efficiently find and organize scholarly articles from the **CSUSB Library** and **OneSearch** systems.  
+> It enables users to search academic resources using **natural language queries** and view organized, citation-based results for streamlined, evidence-based research.
 
+---
 
-# Project documentation
-- [Software Requirements Specification (SRS)](Software-Requirements-Specification)
-- [Architecture Diagram](Architecture-Diagram)
-- [Low Fidelity Diagram](Low-Fidelity-Diagram)
-- [User Guide](User-Guide)
+## 🧾 Project Documentation
 
+- [📄 Software Requirements Specification (SRS)](Software-Requirements-Specification)
+- [🏗️ Architecture Diagram](Architecture-Diagram)
+- [🧩 Low Fidelity Diagram](Low-Fidelity-Diagram)
+- [📘 User Guide](User-Guide)
 
-# Docker setup instructions
-- [Docker Setup Guide](Docker-Setup-Guide)
+---
 
+## 🐳 Docker Setup Instructions
+
+- [⚙️ Docker Setup Guide](Docker-Setup-Guide)
+
+---
+
+## 🗂️ Repository Quick Links
+
+- 🔗 [Main Repository](https://github.com/DrAlzahrani2025Projects/team1f25)
+- 📚 [Wiki Home](https://github.com/DrAlzahrani2025Projects/team1f25/wiki)
+
+---
+
+⭐ *Maintained by Team1F25 – California State University, San Bernardino*
