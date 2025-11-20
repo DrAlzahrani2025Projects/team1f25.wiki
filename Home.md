@@ -1,4 +1,4 @@
-# 🧠 Scholar Assistant
+# 🧠 Scholar AI Assistant
 
 > **Scholar Assistant** is an AI-powered research assistant that helps students and researchers efficiently find and organize scholarly articles from the **CSUSB Library** and **OneSearch** systems.  
 > It enables users to search academic resources using **natural language queries** and view organized, citation-based results for streamlined, evidence-based research.
